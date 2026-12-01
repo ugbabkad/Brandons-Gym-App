@@ -14,8 +14,9 @@ const WORKOUT_DAYS = [
   { label: "Chest + Triceps", groups: { chest: 3, triceps: 2, shoulders: 1 } },
   { label: "Legs", groups: { quads: 2, hamstrings_glutes: 2, calves: 1, core: 1 } },
 ];
-// The dedicated weekly aerobic slot: if no aerobic session in this many days,
-// the next un-requested workout is aerobic.
+// Aerobic is opt-in via the request box ("cardio") and never replaces a lifting
+// day on its own. After this many days without one, the routine screen shows a
+// reminder.
 const AEROBIC_EVERY_DAYS = 7;
 const AEROBIC_DAY = { label: "Aerobic", groups: { aerobic: 1 } };
 // Opt-in via the request box ("full body"): one big lift per major pattern
@@ -316,9 +317,6 @@ function generateRoutine(request) {
       weights = Object.fromEntries(focus.map((k) => [k, 2]));
       label = focus.map(muscleLabel).join(" + ");
     }
-  } else if (aerobicDue(recency) && !avoid.includes("aerobic")) {
-    weights = { ...AEROBIC_DAY.groups };
-    label = AEROBIC_DAY.label;
   } else {
     const day = chooseWorkoutDay(recency, avoid);
     weights = { ...day.groups };

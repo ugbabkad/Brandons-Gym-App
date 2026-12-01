@@ -36,6 +36,13 @@ function renderFocusBanner(primaryGroups) {
   el("routine-focus").innerHTML = `<strong>${escapeHtml(title)}:</strong> ${parts.join(", ")}`;
 }
 
+// Nudges toward the weekly aerobic session without swapping it in for lifting.
+function renderAerobicReminder() {
+  if (currentRoutine.some((e) => e.muscleGroup === "aerobic")) return;
+  if (!aerobicDue(Store.getMuscleGroupRecency())) return;
+  el("routine-focus").innerHTML += `<br><span class="request-applied">No cardio logged in the last ${AEROBIC_EVERY_DAYS} days. Type "cardio" in the request box when you want that session.</span>`;
+}
+
 // Shows what the pre-workout request changed, so it's clear it was understood.
 function renderRequestSummary() {
   const r = currentRequest;
@@ -264,6 +271,7 @@ function showRoutineScreen() {
   if (!Store.getActive()) Store.beginSession(currentRoutine);
   renderFocusBanner(currentPrimaryGroups);
   renderRequestSummary();
+  renderAerobicReminder();
   renderExerciseList();
   el("start-screen").classList.add("hidden");
   if (el("warmup-screen")) el("warmup-screen").classList.add("hidden");
