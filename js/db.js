@@ -38,7 +38,6 @@ const EXERCISE_DB = [
   { name: "Chest-Supported Dumbbell Row", muscleGroup: "back", equipment: "dumbbell", type: "compound" },
   { name: "Straight-Arm Pulldown", muscleGroup: "back", equipment: "cable", type: "isolation" },
   { name: "Machine Row", muscleGroup: "back", equipment: "machine", type: "compound" },
-  { name: "Mid Row Machine", muscleGroup: "back", equipment: "machine", type: "compound" },
   { name: "Kettlebell Bent-Over Row", muscleGroup: "back", equipment: "kettlebell", type: "compound" },
   { name: "Back Extension", muscleGroup: "back", equipment: "bodyweight", type: "isolation" },
 
@@ -63,6 +62,7 @@ const EXERCISE_DB = [
   // Quads
   { name: "Barbell Back Squat", muscleGroup: "quads", equipment: "barbell", type: "compound" },
   { name: "Leg Press", muscleGroup: "quads", equipment: "machine", type: "compound" },
+  { name: "Hex Squat", muscleGroup: "quads", equipment: "machine", type: "compound" },
   { name: "Bulgarian Split Squat", muscleGroup: "quads", equipment: "dumbbell", type: "compound" },
   { name: "Leg Extension", muscleGroup: "quads", equipment: "machine", type: "isolation" },
   { name: "Front Squat", muscleGroup: "quads", equipment: "barbell", type: "compound" },
