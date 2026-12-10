@@ -28,6 +28,9 @@ const EXERCISE_DB = [
   { name: "Barbell Row", muscleGroup: "back", equipment: "barbell", type: "compound" },
   { name: "Lat Pulldown", muscleGroup: "back", equipment: "machine", type: "compound" },
   { name: "Seated Cable Row", muscleGroup: "back", equipment: "cable", type: "compound" },
+  { name: "Wide Neutral-Grip Pulldown", muscleGroup: "back", equipment: "cable", type: "compound" },
+  { name: "Neutral-Grip Pulldown", muscleGroup: "back", equipment: "cable", type: "compound" },
+  { name: "Neutral-Grip Cable Row", muscleGroup: "back", equipment: "cable", type: "compound" },
   { name: "Pull-Up", muscleGroup: "back", equipment: "bodyweight", type: "compound" },
   { name: "Assisted Pull-Up Machine", muscleGroup: "back", equipment: "machine", type: "compound", weightMeaning: "assistance" },
   { name: "T-Bar Row", muscleGroup: "back", equipment: "barbell", type: "compound" },
@@ -93,6 +96,7 @@ const EXERCISE_DB = [
   { name: "Barbell Curl", muscleGroup: "biceps", equipment: "barbell", type: "isolation" },
   { name: "Dumbbell Curl", muscleGroup: "biceps", equipment: "dumbbell", type: "isolation" },
   { name: "Cable Curl", muscleGroup: "biceps", equipment: "cable", type: "isolation" },
+  { name: "EZ-Bar Cable Curl", muscleGroup: "biceps", equipment: "cable", type: "isolation" },
   { name: "Hammer Curl", muscleGroup: "biceps", equipment: "dumbbell", type: "isolation" },
   { name: "Preacher Curl", muscleGroup: "biceps", equipment: "barbell", type: "isolation" },
   { name: "Incline Dumbbell Curl", muscleGroup: "biceps", equipment: "dumbbell", type: "isolation" },
@@ -101,6 +105,7 @@ const EXERCISE_DB = [
 
   // Triceps
   { name: "Cable Triceps Pushdown", muscleGroup: "triceps", equipment: "cable", type: "isolation" },
+  { name: "EZ-Bar Triceps Pushdown", muscleGroup: "triceps", equipment: "cable", type: "isolation" },
   { name: "Skull Crusher", muscleGroup: "triceps", equipment: "barbell", type: "isolation" },
   { name: "Overhead Dumbbell Extension", muscleGroup: "triceps", equipment: "dumbbell", type: "isolation" },
   { name: "Close-Grip Bench Press", muscleGroup: "triceps", equipment: "barbell", type: "compound" },

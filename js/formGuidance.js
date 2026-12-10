@@ -2441,6 +2441,31 @@ const FORM_GUIDANCE_DB = {
     cue: "Sit with your thighs secured under the pad. Pull the bar down to your upper chest, driving your elbows down and back, then let it return with control.",
     mistakes: ["Leaning back and using body momentum instead of pulling with the back", "Pulling the bar behind the neck instead of to the front", "Not letting the bar return to a full stretch overhead between reps"],
   },
+  "Wide Neutral-Grip Pulldown": {
+    family: "seatedPulldownFront",
+    cue: "Use the wide V-shaped bar. Grip the end handles with palms facing each other, then pull to your upper chest, driving your elbows down toward your sides.",
+    mistakes: ["Leaning back and swinging the weight down", "Pulling with the arms instead of driving the elbows down", "Cutting the stretch short at the top"],
+  },
+  "Neutral-Grip Pulldown": {
+    family: "seatedPulldownFront",
+    cue: "Use the straight bar with the D-shaped handles, palms facing each other. Pull to your upper chest with elbows close to your body, then return with control.",
+    mistakes: ["Leaning back and using momentum", "Flaring the elbows out instead of keeping them close", "Not reaching a full stretch between reps"],
+  },
+  "Neutral-Grip Cable Row": {
+    family: "rowSideProfile",
+    cue: "On the low cable, use the bar with the D-shaped handles, palms facing each other. Sit tall, pull to your torso and squeeze your shoulder blades.",
+    mistakes: ["Leaning way back to move the weight", "Rounding the lower back", "Shrugging the shoulders up"],
+  },
+  "EZ-Bar Cable Curl": {
+    family: "curlStandingFront",
+    cue: "Clip the angled bar to the low pulley. Hold the slanted grips palms up, keep your elbows at your sides and curl toward your shoulders.",
+    mistakes: ["Leaning back to help the weight up", "Letting the elbows drift forward", "Dropping the weight on the way down"],
+  },
+  "EZ-Bar Triceps Pushdown": {
+    family: "tricepPushdownSide",
+    cue: "Clip the angled bar to the high pulley. Hold the slanted grips palms down, keep your elbows pinned and push until your arms are straight.",
+    mistakes: ["Elbows flaring away from the body", "Using body weight to push the bar down", "Stopping short of straight arms"],
+  },
   "Barbell Row": {
     family: "rowSideProfile",
     cue: "Hinge at the hips with a flat back, torso roughly 45°. Pull the bar to your lower ribs/upper stomach, squeezing your shoulder blades together, then lower with control.",
